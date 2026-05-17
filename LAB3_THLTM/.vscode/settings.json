@@ -1,0 +1,10 @@
+{
+    "java.project.sourcePaths": ["src"],
+    "java.project.outputPath": "webapp/WEB-INF/classes",
+    "java.project.referencedLibraries": [
+        "webapp/WEB-INF/lib/*.jar",
+        "d:\\JDBC\\mysql-connector-j-9.5.0\\mysql-connector-j-9.5.0.jar",
+        "d:\\Tomcat11\\apache-tomcat-11.0.14\\lib\\servlet-api.jar",
+        "d:\\Tomcat11\\apache-tomcat-11.0.14\\lib\\jsp-api.jar"
+    ]
+}
